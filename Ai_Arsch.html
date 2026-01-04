@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <title>Titel im Tab</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="Great_rune.png">
+
+  <style>
+    body {
+      background-color: #363636;
+      color: white;
+      font-family: Arial, sans-serif;
+    }
+
+    img {
+      width: 250px;
+      border-radius: 20px;
+    }
+
+    nav a {
+      margin-right: 10px;
+      color: white;
+      text-decoration: none;
+    }
+
+    .container {
+      background-color: lightblue;
+      padding: 20px;
+      width: 300px;
+      margin: 20px 0;
+      color: black;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <img src="Great_rune.png" alt="Logo">
+  <h1>Header</h1>
+
+  <nav>
+    <a href="#">Start</a>
+    <a href="#">Über mich</a>
+    <a href="#">Kontakt</a>
+  </nav>
+
+  <a href="https://google.de" target="_blank">Google</a>
+
+  <form>
+    <label for="email">E-Mail:</label><br>
+    <input
+      type="email"
+      id="email"
+      placeholder="name@beispiel.de"
+      required
+    >
+    <br><br>
+    <button type="submit">Absenden</button>
+  </form>
+</header>
+
+<main>
+  <h1>Hauptinhalt</h1>
+  <p>Hier steht der wichtigste Inhalt der Seite.</p>
+
+  <h2>HTML Grundstruktur</h2>
+  <ul>
+    <li>&lt;!DOCTYPE html&gt; → HTML5</li>
+    <li>&lt;head&gt; → unsichtbare Infos</li>
+    <li>&lt;body&gt; → sichtbarer Inhalt</li>
+    <li>&lt;h1&gt; → wichtigste Überschrift</li>
+    <li>&lt;p&gt; → Text</li>
+    <li>&lt;img&gt; → Bilder</li>
+  </ul>
+
+  <img src="HTML-5-Badge-Logo.png" alt="HTML Logo">
+
+  <h2>Kontakt</h2>
+  <form action="/absenden" method="post">
+    <label>
+      Name:
+      <input type="text" name="name">
+    </label>
+    <button type="submit">Absenden</button>
+  </form>
+</main>
+
+<section>
+  <h2>Über Sections</h2>
+  <p>Sections teilen die Website in sinnvolle Abschnitte.</p>
+</section>
+
+<div class="container">
+  <h2>Produkt</h2>
+  <p>Preis</p>
+  <button>Kaufen</button>
+</div>
+
+<div class="container">
+  <h2>Container mit Bild</h2>
+  <img src="Contaioner.png" alt="Box">
+</div>
+
+<footer>
+  <ul>
+    <li>Copyright</li>
+    <li>Links</li>
+    <li>Impressum</li>
+  </ul>
+</footer>
+
+</body>
+</html>
